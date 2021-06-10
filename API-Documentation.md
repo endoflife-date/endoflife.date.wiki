@@ -1,3 +1,7 @@
+Note: The API is currently in Alpha - it is barely documented and just functional. There might be breakage, as we work on improving it. If you face any issues, please [file an issue](https://github.com/endoflife-date/endoflife.date/issues/new).
+
+The API specification is just 2 endpoints:
+
 # `/api/:tool.json`
 
 A list of tool objects, each of which has the following properties (as per OpenAPI Specification)
@@ -46,7 +50,7 @@ required:
   - cycle
 ```
 
-See the following URLs for example:
+The schema might break for some specific pages, where the headings are overwritten. See the following URLs for example:
 
 - https://endoflife.date/api/ubuntu.json
 - https://endoflife.date/api/nodejs.json
