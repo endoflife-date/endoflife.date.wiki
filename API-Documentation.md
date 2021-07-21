@@ -1,6 +1,6 @@
 Note: The API is currently in Alpha - it is barely documented and just functional. There might be breakage, as we work on improving it. If you face any issues, please [file an issue](https://github.com/endoflife-date/endoflife.date/issues/new).
 
-The API specification is just 2 endpoints:
+The API specification is just 3 endpoints:
 
 # `/api/:tool.json`
 
@@ -64,3 +64,9 @@ Same as the above, but data for only the corresponding release cycle is provided
 - https://endoflife.date/api/python/3.9.json
 - https://endoflife.date/api/ruby/3.0.json
 - https://endoflife.date/api/nodejs/16.json
+
+# `/api/all.json`
+
+Returns a simple list of tools as strings. You can use each of these as a parameter to the other endpoints.
+
+- https://endoflife.date/api/all.json
