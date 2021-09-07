@@ -1,7 +1,9 @@
 ## Summary
 
 Total pageviews    107,887
+
 Total unique visitors     53,817
+
 Total bandwidth used     3 GB
 
 ## Pageviews
