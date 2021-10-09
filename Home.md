@@ -4,3 +4,4 @@ Welcome to the endoflife.date wiki!
 - [[Netlify Analytics Reports]]
 - [[API Documentation]]
 - [[Guiding Principles]]
+- [[Governance]]
