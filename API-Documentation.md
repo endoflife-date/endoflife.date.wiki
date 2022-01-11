@@ -64,6 +64,7 @@ Same as the above, but data for only the corresponding release cycle is provided
 - https://endoflife.date/api/python/3.9.json
 - https://endoflife.date/api/ruby/3.0.json
 - https://endoflife.date/api/nodejs/16.json
+- https://endoflife.date/api/rhel/RHEL%207.json
 
 # `/api/all.json`
 
