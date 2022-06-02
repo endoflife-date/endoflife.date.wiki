@@ -58,3 +58,4 @@ Here's some ideas on how we can build upon this automation tooling:
 - [ ] Make use of `latestReleaseDate` field by showcasing it in the UI/API. This can also be used for RSS feed updates.
 - [ ] Find a sensible way to "pin" certain fields so not everything is automatically updated.
 - [ ] Generate a list of "supported" vs "unsupported" releases that can be used for automation purposes.
+- [ ] Allow changing of changelogTemplate easily within release-data to allow the automation of releases such as NVIDIA Driver who do not follow a set pattern for URLs. 
