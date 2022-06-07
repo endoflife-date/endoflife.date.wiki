@@ -17,3 +17,5 @@ Google comprises a majority of our traffic, as per Netlify Analytics, so these n
 - [[GSUR/2022-01]]
 - [[GSUR/2022-02]]
 - [[GSUR/2022-03]]
+- [[GSUR/2022-04]]
+- [[GSUR/2022-05]]
