@@ -6,3 +6,4 @@ Welcome to the endoflife.date wiki!
 - [[Guiding Principles]]
 - [[Governance]]
 - [[Development/CSP]]
+- [[Automation]]
