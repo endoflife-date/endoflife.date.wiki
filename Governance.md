@@ -17,7 +17,8 @@ The project relies on the following:
 2. We collect donations for the project via [GitHub Sponsors](https://github.com/sponsors/endoflife-date/) and [Open Collective](https://opencollective.com/endoflife-date). The GitHub Sponsors account is linked to OpenCollective, so the money via GitHub also reaches OpenCollective. This shows up as a single contributor on Open Collective.
 3. The minimal finance expense is domain renewal, which is now pre-paid for the next \~10 years.
 4. We also pay for Netlify Analytics ($9/month).
-5. All payments flow through @captn3m0 for now.
+5. In the past, some payments have flown through @captn3m0. They're mostly redirected using Open Collective now
+6. We're sponsoring a few other projects directly - See https://github.com/endoflife-date/endoflife.date/discussions/287.
 
 ## Ownership and Access
 
