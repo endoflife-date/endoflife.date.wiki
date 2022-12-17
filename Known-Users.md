@@ -12,6 +12,7 @@ If your product or team relies on endoflife.date (especially the API), [please l
 - [Drop Python](https://hugovk.github.io/drop-python/) uses it to track PyPi packages using EOL versions of Python.
 - <https://github.com/adriens/endoflife.date-neo4j> inserts the EOL data into a Neo4J database for Analysis.
 - https://github.com/rikuson/eol.bar (now archived) EOL schedule on graphical interface by generating SVG image representations.
+- <https://github.com/andyw8/pocket-ruby/pull/98> uses it to run the test-suite only on [supported Ruby versions](https://github.com/andyw8/pocket-ruby/pull/98)
 
 ### Libraries
 
