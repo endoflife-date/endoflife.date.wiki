@@ -1,0 +1,36 @@
+If your product or team relies on endoflife.date (especially the API), [please let us know](https://github.com/endoflife-date/endoflife.date/discussions/categories/show-and-tell).
+
+### End-users
+
+- [kics](https://github.com/Checkmarx/kics) uses the API to keep [their Python/PHP versions](https://github.com/Checkmarx/kics/pull/5823) always updated.
+- [Kots](https://kots.io/) uses it to [stay on a supported Kubernetes version](https://github.com/replicatedhq/kots/pull/2960)
+- [xsar](https://cyclobs.ifremer.fr/static/sarwing_datarmor/xsar/) uses it to run their test-suite on [all currently supported Python versions]
+(https://github.com/umr-lops/xsar/pull/90).
+- [gradle-dependency-extractor](https://github.com/gradle/github-dependency-extractor) uses it to run their test-suite on [all currently supported Java versions]
+(https://github.com/umr-lops/xsar/pull/90).
+- [Django Release Cycle](https://jefftriplett.com/django-release-cycle/) website uses the API to fetch data about Django EOL dates.
+- [Drop Python](https://hugovk.github.io/drop-python/) uses it to track PyPi packages using EOL versions of Python.
+- <https://github.com/adriens/endoflife.date-neo4j> inserts the EOL data into a Neo4J database for Analysis.
+- https://github.com/rikuson/eol.bar (now archived) EOL schedule on graphical interface by generating SVG image representations.
+
+### Libraries
+
+These are modules that can be plugged-in to other applications, typically via the CI.
+
+- [latest-python-versions](https://github.com/snok/latest-python-versions) gives you a dynamic Python version matrix for your Github Actions workflows. It uses the [API to determine the oldest supported Python version](https://github.com/snok/latest-python-versions/pull/4).
+- [Semaphore](https://github.com/teamfurther/semaphore) parses the API and publishes it for consumption using [Prometheus](https://prometheus.io/docs/instrumenting/exposition_formats/).
+- [Deps Report](https://github.com/MeilleursAgents/deps-report) generates a report of the outdated dependencies for a specified project. It uses the API to detect if an [unsuported version of Python is being used](https://github.com/MeilleursAgents/deps-report/pull/10).
+- [debian-lts-versions](https://github.com/rcarpio-hbo/debian-lts-versions) fetches the list of Debian LTS versions for use in GitHub Actions. It uses the API to fetch the list of debian versions.
+- [dbmisvc-docker](https://github.com/hms-dbmi/dbmisvc-docker) bootstraps docker images and uses the API to ensure a supported OS+Language combination is used.
+
+## API Clients
+
+These are generic API Clients for the endoflife.date API, typically with a CLI interface to query the API and/or a package that can be used in other applications.
+
+URL | Language
+--- | ---
+https://github.com/hrbrmstr/croaked | R
+https://github.com/kobayashi/eol | Go
+https://github.com/MatheusRich/end_of_life | Ruby
+https://github.com/mcandre/cicada | Go
+https://github.com/hugovk/norwegianblue | Python
