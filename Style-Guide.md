@@ -4,25 +4,28 @@ This applies to the product document structure (Front-Matter YAML for Metadata, 
 
 ### Front Matter YAML
 
-- Order of attributes (each block is separated by a blank line):
-  1. Product level informations
-    1. `title` / `category` / `iconSlug` / `permalink` / `alternate_urls` / `versionCommand` / `releasePolicyLink`
-    2. `changelogTemplate` / `releaseLabel` / `LTSLabel`
-    3. `activeSupportColumn` / `releaseColumn` / `releaseDateColumn` / `eolColumn`
-  4. `purls`
-  5. `auto`
-  6. `releases`  (each release is separated by a blank line)
-- No use of `<abbr>` (prefer the following syntax `*[<acronym>]: <title>`).
-- `changelogTemplate` on one line, between double quotes if it is containing a liquid expression (that may prevent the link to be split on multiple lines by `latest.py` - to be confirmed).
-- No quotes around dates.
-- Versions and cycles always inside double quotes.
+Order of attributes (each block is separated by a blank line):
+1. Product level informations (`title`, `category`, `iconSlug`, `permalink`, `alternate_urls`, `versionCommand`, `releasePolicyLink`, `changelogTemplate`)
+2. Formatting (`releaseLabel`, `LTSLabel`, `activeSupportColumn`, `releaseColumn`, `releaseDateColumn`, `eolColumn`)
+3. Product identifiers (`identifiers`)
+4. Auto update configuration (`auto`)
+5. Release cycles (`releases` - each release is separated by a blank line).
+
+Some rules on individual fields:
+
+- Dates (such as `releaseDate`) must never be quoted.
+- Versions and cycles must always be quoted (double quotes).
+- `changelogTemplate` must be on one line, between double quotes if it's containing a liquid expression.
 
 ## Text
 
-- Max line length in description: 100 characters (exceptions are OK for instance for lines ending with a long link).
+Some rules regarding the markdown description:
+
+- Keep Product Description limited to the first blockquote.
+- Try to keep line length at 100 characters maximum.
 - No [links reference definitions](https://github.github.com/gfm/#link-reference-definitions), except if a link is repeated.
 - Explain acronyms if it is not obvious or part of the product name (but try to avoid acronyms).
-- Keep Product Description limited to the first blockquote.
+- Do not use `<abbr>`, use the following syntax `*[<acronym>]: <title>` (put at the end of the file). With this syntax you don't have to repeat the definition multiple times.
 
 # Tone
 
