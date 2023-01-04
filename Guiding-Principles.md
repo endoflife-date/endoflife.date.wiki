@@ -44,3 +44,7 @@ The best URLs are the obvious ones. We support alternate URLs for redirects - us
 ## Use primary sources
 
 Do not track content unless we have a first-party link for it. Links from a product page should go out mainly to the official websites, and occasionally to helpful third-party sources. Prefer primary sources wherever possible.
+
+## Talk to projects
+
+Anyone can reach out to projects and ask for corrections, or additional information. Be concrete about requests, and link to [our recommendations](https://endoflife.date/recommendations), if relevant.
