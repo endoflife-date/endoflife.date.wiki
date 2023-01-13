@@ -8,3 +8,4 @@ Welcome to the endoflife.date wiki!
 - [[Development/CSP]]
 - [[Automation]]
 - [[Known Users]]
+- [[Guide for Maintainers]]
