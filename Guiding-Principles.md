@@ -15,6 +15,8 @@ The website exists to be useful to the readers, mainly because this information 
 
 Showing older releases makes it confusing, especially if they are very old releases. Hence, we do not want to link to unsupported releases in the website. The API however, can showcase these - for programmatic uses.
 
+This also means ignoring any development, trunk, rc, nightly releases - we only list releases that are considered as production-ready, or stable.
+
 ## Consistent tone.
 
 We will often have to rewrite and summarize multiple pages worth of information. Adopt a **neutral third-person tone**. Remember, this is an unofficial website, and a statement like:
