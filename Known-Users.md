@@ -4,12 +4,10 @@ If your product or team relies on endoflife.date (especially the API), [please l
 
 - [kics](https://github.com/Checkmarx/kics) uses the API to keep [their Python/PHP versions](https://github.com/Checkmarx/kics/pull/5823) always updated.
 - [Kots](https://kots.io/) uses it to [stay on a supported Kubernetes version](https://github.com/replicatedhq/kots/pull/2960)
-- [xsar](https://cyclobs.ifremer.fr/static/sarwing_datarmor/xsar/) uses it to run their test-suite on [all currently supported Python versions]
-(https://github.com/umr-lops/xsar/pull/90).
-- [gradle-dependency-extractor](https://github.com/gradle/github-dependency-extractor) uses it to run their test-suite on [all currently supported Java versions]
-(https://github.com/umr-lops/xsar/pull/90).
+- [xsar](https://cyclobs.ifremer.fr/static/sarwing_datarmor/xsar/) uses it to run their test-suite on [all currently supported Python versions](https://github.com/umr-lops/xsar/pull/90).
+- [gradle-dependency-extractor](https://github.com/gradle/github-dependency-extractor) uses it to run their test-suite on [all currently supported Java versions](https://github.com/umr-lops/xsar/pull/90).
 - [Django Release Cycle](https://jefftriplett.com/django-release-cycle/) website uses the API to fetch data about Django EOL dates.
-- [Drop Python](https://hugovk.github.io/drop-python/) uses it to track PyPi packages using EOL versions of Python.
+- [Drop Python](https://hugovk.github.io/drop-python/) uses it to track PyPI packages using EOL versions of Python.
 - <https://github.com/adriens/endoflife.date-neo4j> inserts the EOL data into a Neo4J database for Analysis.
 - https://github.com/rikuson/eol.bar (now archived) EOL schedule on graphical interface by generating SVG image representations.
 - <https://github.com/andyw8/pocket-ruby/pull/98> uses it to run the test-suite only on [supported Ruby versions](https://github.com/andyw8/pocket-ruby/pull/98)
