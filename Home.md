@@ -9,3 +9,4 @@ Welcome to the endoflife.date wiki!
 - [[Automation]]
 - [[Known Users]]
 - [[Guide for Maintainers]]
+- [[Style Guide]]
