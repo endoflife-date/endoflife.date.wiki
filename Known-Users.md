@@ -12,6 +12,7 @@ If your product or team relies on endoflife.date (especially the API), [please l
 - https://github.com/rikuson/eol.bar (now archived) EOL schedule on graphical interface by generating SVG image representations.
 - <https://github.com/andyw8/pocket-ruby/pull/98> uses it to run the test-suite only on [supported Ruby versions](https://github.com/andyw8/pocket-ruby/pull/98)
 - Dynatrace [uses the API](https://github.com/endoflife-date/endoflife.date/issues/2362) to verify EOL dates and checking for new OS versions supported by their product.
+- Shodan [uses the API](https://github.com/endoflife-date/endoflife.date/discussions/2811) to [tag various software that reached EOL](https://www.shodan.io/search/report?query=tag%3Aeol-product).
 
 ### Libraries
 
