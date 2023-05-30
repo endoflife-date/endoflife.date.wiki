@@ -13,6 +13,7 @@ If your product or team relies on endoflife.date (especially the API), [please l
 - <https://github.com/andyw8/pocket-ruby/pull/98> uses it to run the test-suite only on [supported Ruby versions](https://github.com/andyw8/pocket-ruby/pull/98)
 - Dynatrace [uses the API](https://github.com/endoflife-date/endoflife.date/issues/2362) to verify EOL dates and checking for new OS versions supported by their product.
 - Shodan [uses the API](https://github.com/endoflife-date/endoflife.date/discussions/2811) to [tag various software that reached EOL](https://www.shodan.io/search/report?query=tag%3Aeol-product).
+- [Vulcan Cyber](https://vulcan.io/) uses the API to [provide EOL information and alerts for hosts](https://help.vulcancyber.com/en/articles/7025263-end-of-life-eol-for-os-version)
 
 ### Libraries
 
