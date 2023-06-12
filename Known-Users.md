@@ -36,3 +36,4 @@ https://github.com/kobayashi/eol | Go
 https://github.com/MatheusRich/end_of_life | Ruby
 https://github.com/mcandre/cicada | Go
 https://github.com/hugovk/norwegianblue | Python
+https://github.com/Coolomina/eol-rb, https://rubygems.org/gems/eol_rb | Ruby
