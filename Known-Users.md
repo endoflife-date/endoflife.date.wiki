@@ -4,7 +4,7 @@ If your product or team relies on endoflife.date (especially the API), [please l
 
 - [kics](https://github.com/Checkmarx/kics) uses the API to keep [their Python/PHP versions](https://github.com/Checkmarx/kics/pull/5823) always updated.
 - [Kots](https://kots.io/) uses it to [stay on a supported Kubernetes version](https://github.com/replicatedhq/kots/pull/2960)
-- [xsar](https://cyclobs.ifremer.fr/static/sarwing_datarmor/xsar/) uses it to run their test-suite on [all currently supported Python versions](https://github.com/umr-lops/xsar/pull/90).
+- [xsar](https://cyclobs.ifremer.fr/static/sarwing_datarmor/xsar/) uses it to run their test-suite on [all currenrently supported Python versions](https://github.com/umr-lops/xsar/pull/90).
 - [gradle-dependency-extractor](https://github.com/gradle/github-dependency-extractor) uses it to run their test-suite on [all currently supported Java versions](https://github.com/umr-lops/xsar/pull/90).
 - [Django Release Cycle](https://jefftriplett.com/django-release-cycle/) website uses the API to fetch data about Django EOL dates.
 - [Drop Python](https://hugovk.github.io/drop-python/) uses it to track PyPI packages using EOL versions of Python.
@@ -14,6 +14,7 @@ If your product or team relies on endoflife.date (especially the API), [please l
 - Dynatrace [uses the API](https://github.com/endoflife-date/endoflife.date/issues/2362) to verify EOL dates and checking for new OS versions supported by their product.
 - Shodan [uses the API](https://github.com/endoflife-date/endoflife.date/discussions/2811) to [tag various software that reached EOL](https://www.shodan.io/search/report?query=tag%3Aeol-product).
 - [Vulcan Cyber](https://vulcan.io/) uses the API to [provide EOL information and alerts for hosts](https://help.vulcancyber.com/en/articles/7025263-end-of-life-eol-for-os-version)
+- [Renovate Bot](https://docs.renovatebot.com/modules/datasource/endoflife-date/) has a plugin that lets you upgrade to the latest release.
 
 ### Libraries
 
