@@ -15,6 +15,7 @@ If your product or team relies on endoflife.date (especially the API), [please l
 - Shodan [uses the API](https://github.com/endoflife-date/endoflife.date/discussions/2811) to [tag various software that reached EOL](https://www.shodan.io/search/report?query=tag%3Aeol-product).
 - [Vulcan Cyber](https://vulcan.io/) uses the API to [provide EOL information and alerts for hosts](https://help.vulcancyber.com/en/articles/7025263-end-of-life-eol-for-os-version)
 - [Renovate Bot](https://docs.renovatebot.com/modules/datasource/endoflife-date/) has a plugin that lets you upgrade to the latest release.
+- [Linuxfabrik](https://www.linuxfabrik.ch) is using the API [in their Nagios-compatible Monitoring Plugins](https://github.com/endoflife-date/endoflife.date/discussions/3776).
 
 ### Libraries
 
