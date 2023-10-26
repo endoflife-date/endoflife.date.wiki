@@ -5,11 +5,11 @@ This applies to the product document structure (Front-Matter YAML for Metadata, 
 ### Front Matter YAML
 
 Order of attributes (each block is separated by a blank line):
-1. Product level informations (`title`, `category`, `iconSlug`, `permalink`, `alternate_urls`, `versionCommand`, `releasePolicyLink`, `changelogTemplate`)
-2. Formatting (`releaseLabel`, `LTSLabel`, `activeSupportColumn`, `releaseColumn`, `releaseDateColumn`, `eolColumn`)
+1. Product level informations: `title`, `category`, `tags`, `iconSlug`, `permalink`, `alternate_urls`, `versionCommand`, `releasePolicyLink`, `releaseImage`, `changelogTemplate`
+2. Formatting: `releaseLabel`, `LTSLabel`, `eolColumn`, `eolWarnThreshold`, `activeSupportColumn`, `activeSupportWarnThreshold`, `releaseColumn`, `releaseDateColumn`, `discontinuedColumn`, `discontinuedWarnThreshold`, `extendedSupportColumn`, `extendedSupportWarnThreshold`
 3. Product identifiers (`identifiers`)
 4. Auto update configuration (`auto`)
-5. Release cycles (`releases` - each release is separated by a blank line).
+5. Release cycles (`releases` - each release is separated by a blank line): `releaseCycle`, `releaseLabel`, `codename`, `releaseDate`, `lts`, `support`, `eol`, `extendedSupport`, `discontinued`, `latest`, `latestReleaseDate`, `link`
 
 Some rules on individual fields:
 
