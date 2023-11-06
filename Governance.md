@@ -10,6 +10,7 @@ The project relies on the following:
 2. GitHub Actions for [[Automation]].
 3. Namecheap as the domain registrar.
 4. Netlify as the website host and DNS management.
+5. Migadu for our email setup
 
 ## Finances
 
@@ -19,6 +20,8 @@ The project relies on the following:
 4. We also pay for Netlify Analytics ($9/month).
 5. In the past, some payments have flown through @captn3m0. They're mostly redirected using Open Collective now
 6. We're sponsoring a few other projects directly - See https://github.com/endoflife-date/endoflife.date/discussions/287.
+7. We're applying to join Oasis Open, to contribute to the OpenEoX TC.
+8. We're looking for sponsorship from Datadog and other sources.
 
 ## Ownership and Access
 
