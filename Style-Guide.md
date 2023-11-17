@@ -15,6 +15,8 @@ Some rules on individual fields:
 
 - Dates (such as `releaseDate`) must never be quoted.
 - Versions and cycles must always be quoted (double quotes).
+- Version ranges with space surrounded dash, e.g. `2 - 5`
+- Version list separated with comma and space, e.g. `2, 4 - 7, 9`
 - `changelogTemplate` must be on one line, between double quotes if it's containing a liquid expression.
 
 ## Text
