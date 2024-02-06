@@ -14,8 +14,9 @@ If your product or team relies on endoflife.date (especially the API), [please l
 - Dynatrace [uses the API](https://github.com/endoflife-date/endoflife.date/issues/2362) to verify EOL dates and checking for new OS versions supported by their product.
 - Shodan [uses the API](https://github.com/endoflife-date/endoflife.date/discussions/2811) to [tag various software that reached EOL](https://www.shodan.io/search/report?query=tag%3Aeol-product).
 - [Vulcan Cyber](https://vulcan.io/) uses the API to [provide EOL information and alerts for hosts](https://help.vulcancyber.com/en/articles/7025263-end-of-life-eol-for-os-version)
-- [Renovate Bot](https://docs.renovatebot.com/modules/datasource/endoflife-date/) has a plugin that lets you upgrade to the latest release.
+- [Renovate Bot](https://renovatebot.com) has [a plugin](https://docs.renovatebot.com/modules/datasource/endoflife-date/) that lets you upgrade to the latest release.
 - [Linuxfabrik](https://www.linuxfabrik.ch) is using the API [in their Nagios-compatible Monitoring Plugins](https://github.com/endoflife-date/endoflife.date/discussions/3776).
+- [Chainguard](https://www.chainguard.dev/) is using the API to [track EOL dates](https://edu.chainguard.dev/chainguard/chainguard-images/versions/) for various products that they publish images for.
 
 ### Libraries
 
