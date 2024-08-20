@@ -1,14 +1,14 @@
 A short guide to labels we use on the project:
 
-: Request
+### Request
 
 Apply on issues where a new product is requested. Automatically applied on the Request issue template.
 
-: New Product
+### New Product
 
 Apply manually on new product PRs.
 
-: request/very-helpful
+### request/very-helpful
 
 Apply manually on request issues, where either of these of criteria is met:
 
