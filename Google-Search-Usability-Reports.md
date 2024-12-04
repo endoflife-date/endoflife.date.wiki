@@ -2,7 +2,11 @@ These reports document our traffic search patterns and reach over time. These ar
 
 Google comprises a majority of our traffic, as per Netlify Analytics, so these numbers are fairly indicative.
 
+## 2020
+
 - [GSUR/2020-12](https://github.com/endoflife-date/endoflife.date/files/5760097/https.__endoflife.date_-Performance-on-Search-2021-01-02.zip)
+
+## 2021
 - [[GSUR/2021-02]]
 - [[GSUR/2021-03]]
 - [[GSUR/2021-04]]
@@ -14,6 +18,8 @@ Google comprises a majority of our traffic, as per Netlify Analytics, so these n
 - [[GSUR/2021-10]]
 - [[GSUR/2021-11]]
 - [[GSUR/2021-12]]
+
+## 2022
 - [[GSUR/2022-01]]
 - [[GSUR/2022-02]]
 - [[GSUR/2022-03]]
@@ -26,6 +32,9 @@ Google comprises a majority of our traffic, as per Netlify Analytics, so these n
 - [[GSUR/2022-10]]
 - [[GSUR/2022-11]]
 - [[GSUR/2022-12]]
+
+## 2023
+
 - [[GSUR/2023-01]]
 - [[GSUR/2023-02]]
 - [[GSUR/2023-03]]
@@ -38,6 +47,9 @@ Google comprises a majority of our traffic, as per Netlify Analytics, so these n
 - [[GSUR/2023-10]]
 - [[GSUR/2023-11]]
 - [[GSUR/2023-12]]
+
+## 2024
+
 - [[GSUR/2024-01]]
 - [[GSUR/2024-02]]
 - [[GSUR/2024-03]]
@@ -50,3 +62,18 @@ Google comprises a majority of our traffic, as per Netlify Analytics, so these n
 - [[GSUR/2024-10]]
 - [[GSUR/2024-11]]
 - [[GSUR/2024-12]]
+
+## 2025
+
+- [[GSUR/2025-01]]
+- [[GSUR/2025-02]]
+- [[GSUR/2025-03]]
+- [[GSUR/2025-04]]
+- [[GSUR/2025-05]]
+- [[GSUR/2025-06]]
+- [[GSUR/2025-07]]
+- [[GSUR/2025-08]]
+- [[GSUR/2025-09]]
+- [[GSUR/2025-10]]
+- [[GSUR/2025-11]]
+- [[GSUR/2025-12]]
