@@ -18,6 +18,7 @@ If your product or team relies on endoflife.date (especially the API), [please l
 - [Linuxfabrik](https://www.linuxfabrik.ch) is using the API [in their Nagios-compatible Monitoring Plugins](https://github.com/endoflife-date/endoflife.date/discussions/3776).
 - [Chainguard](https://www.chainguard.dev/) is using the API to [track EOL dates](https://edu.chainguard.dev/chainguard/chainguard-images/versions/) for various products that they publish images for.
 - [Aikido](https://www.aikido.dev/scanners/outdated-eol-software) uses our API to provide scanning for outdated software.
+- [JDisc](https://jdisc.com/) uses the API to provide EOL information for a customer's inventory, specific to Windows/Linux OS. [Blog Post](https://jdisc.com/2024/12/20/spot-eol-operating-systems-before-its-too-late/) and [discussion thread](https://jdisc.com/2024/12/20/spot-eol-operating-systems-before-its-too-late/).
 
 ### Libraries
 
