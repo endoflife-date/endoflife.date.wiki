@@ -42,3 +42,7 @@ https://github.com/MatheusRich/end_of_life | Ruby
 https://github.com/mcandre/cicada | Go
 https://github.com/hugovk/norwegianblue | Python
 https://github.com/Coolomina/eol-rb, https://rubygems.org/gems/eol_rb | Ruby
+
+## Dashboards
+
+- https://the-wright-jamie.dev/lifeline/ by @the-wright-jamie allows you to visualize endoflife.date data for multiple products in a single dashboard, using Gantt charts.
