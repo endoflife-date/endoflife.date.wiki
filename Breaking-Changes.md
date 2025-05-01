@@ -23,5 +23,5 @@ This is primarily for maintainers:
 
 1. Tag any such change PR or Issue with the label `Breaking Change`. We already do this in most cases, but having a clear framework (see above) will be helpful to take these calls.
 2. Announce such changes (Ideally automatic RSS feed, and an automated github issue so we don't have to do it).
-3. Wait 7 days before merging any such changes, ideally with some automation (such as keeping such PRs as failing in final step till the 7 day timer is up).
+3. Wait 7 days before merging any such changes, ideally with some automation (such as keeping such PRs as failing in final step till the 7 day timer is up). 7 days is the minimum, but we should be open to extending it if the community will be helped by it.
 4. Put a banner on the impacted page about the upcoming breaking change (automated as well?)
