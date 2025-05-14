@@ -7,6 +7,7 @@ This page tracks our approach to Breaking Changes towards our users, whether via
 3. Release Cycle Format changes. Such as a product switching from x.y to merely x
 4. The definition of a given field changing (such as `lts` or `eol`)
 5. Page deletions
+6. Update of the permalink, even if a redirection is set up ([it breaks CORS when using the API](https://github.com/endoflife-date/endoflife.date/issues/4606)).
 
 ### A few examples of what would not count as a breaking change (non-exhaustive):
 
