@@ -10,3 +10,4 @@ Welcome to the endoflife.date wiki!
 - [[Known Users]]
 - [[Guide for Maintainers]]
 - [[Style Guide]]
+- [[Breaking Changes]]
