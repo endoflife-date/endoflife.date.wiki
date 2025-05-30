@@ -1,1 +1,1 @@
-See https://endoflife.date/docs/api instead
+See https://endoflife.date/docs/api/v1/.
