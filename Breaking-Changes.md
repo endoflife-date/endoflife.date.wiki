@@ -5,7 +5,7 @@ This page tracks our approach to Breaking Changes towards our users, whether via
 1. A change in product itself. If a page was tracking X, but it will track Y instead.
 2. A split or merge in the product page(s).
 3. Release Cycle Format changes. Such as a product switching from x.y to merely x
-4. The definition of a given field changing (such as `lts` or `eol`)
+4. The definition of a given field changing (such as `lts` or `eol`), including custom column definition.
 5. Page deletions
 6. Update of the permalink, even if a redirection is set up ([it breaks CORS when using the API](https://github.com/endoflife-date/endoflife.date/issues/4606)).
 
@@ -14,7 +14,6 @@ This page tracks our approach to Breaking Changes towards our users, whether via
 1. Major changes in the underlying product support policy itself.
 2. License changes in the product.
 3. Regular correction of EOL dates or other data, such as release dates, even if it might be drastic (such as a typo from 2005 -> 2025.
-4. Breaking changes in custom columns, since these are considered free-form.
 5. Regular compaction of release cycles, such as if a product only supports the latest minor release and older minor releases are compacted to a single major release. While this reduces the visibility of a release, the information on the page remains exactly the same.
 6. Changes in `lts` field usage.
 
