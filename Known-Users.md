@@ -32,6 +32,7 @@ These are modules that can be plugged-in to other applications, typically via th
 - [Deps Report](https://github.com/MeilleursAgents/deps-report) generates a report of the outdated dependencies for a specified project. It uses the API to detect if an [unsuported version of Python is being used](https://github.com/MeilleursAgents/deps-report/pull/10).
 - [debian-lts-versions](https://github.com/rcarpio-hbo/debian-lts-versions) fetches the list of Debian LTS versions for use in GitHub Actions. It uses the API to fetch the list of debian versions.
 - [dbmisvc-docker](https://github.com/hms-dbmi/dbmisvc-docker) bootstraps docker images and uses the API to ensure a supported OS+Language combination is used.
+- [cogeol](https://github.com/open-nudge/cogeol#usage) lets you update your Python `pyproject.toml` using the API automatically to the latest supported Python version.
 
 ## API Clients
 
