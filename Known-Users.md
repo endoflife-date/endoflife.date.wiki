@@ -22,6 +22,7 @@ If your product or team relies on endoflife.date (especially the API), [please l
 - [Thomson Reuters](https://github.com/endoflife-date/endoflife.date/issues/6991) for internal EOL-reporting.
 - [Mondoo](https://mondoo.com/) to [power their EOL detection](https://github.com/endoflife-date/endoflife.date/discussions/7608).
 - [Metaport](https://getmetaport.com) uses the API to generate maintenance charts for use by Project Managers for maintenance planning.
+- An [EOL Software Bot](https://t.me/eol_software_bot) for Telegram by @artemiux that notifies you every Monday. See [discussion thread](https://github.com/endoflife-date/endoflife.date/discussions/8276) and [source code](https://github.com/artemiux/eol-software-bot)
 
 ### Libraries
 
