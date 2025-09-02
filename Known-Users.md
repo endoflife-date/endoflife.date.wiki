@@ -48,6 +48,7 @@ https://github.com/mcandre/cicada | Go
 https://github.com/hugovk/norwegianblue | Python
 https://github.com/Coolomina/eol-rb, https://rubygems.org/gems/eol_rb | Ruby
 https://git-repo.iml.unibe.ch/iml-open-source/eol-check, https://os-docs.iml.unibe.ch/eol-check/index.html | Bash
+https://github.com/alexaandru/eol | Go
 
 ## Dashboards
 
