@@ -25,7 +25,8 @@ The project relies on the following:
 
 ## Ownership and Access
 
-- @captn3m0 is the only owner on the GitHub organization, and the only one with domain management access on namecheap.
+- @captn3m0 and @marcwrobel are owners on the GitHub organization
+- @captn3m0 has domain management access on namecheap.
 - The @endoflife-date/everyone team grants write access to repos in the organization.
 - DNS management access is with @BiNZGi and @captn3m0 on the Netlify Team. DNS is delegated as per <https://docs.netlify.com/domains-https/netlify-dns/delegate-to-netlify/>.
 
