@@ -26,6 +26,7 @@ If your product or team relies on endoflife.date (especially the API), [please l
 - A [Raycast extension](https://www.raycast.com/csigritz/end-of-life) for MacOS by @csigritz that shows EOL pages inside Raycast.
 - [XEOL](https://github.com/xeol-io/xeol), uses the API to implements a scanner for end-of-life (EOL) software and dependencies in container images, filesystems, and SBOMs.
 - [endoflife_exporter](https://github.com/reimlima/endoflife_exporter) uses the API to implement a Prometheus Exporter to monitor end of life for a given service.
+- [geol](https://github.com/opt-nc/geol) uses the API to expose endoflife.date data on the terminal.
 
 ### Libraries
 
