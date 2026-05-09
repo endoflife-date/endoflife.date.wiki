@@ -28,6 +28,7 @@ If your product or team relies on endoflife.date (especially the API), [please l
 - [endoflife_exporter](https://github.com/reimlima/endoflife_exporter) uses the API to implement a Prometheus Exporter to monitor end of life for a given service.
 - [geol](https://github.com/opt-nc/geol) uses the API to expose endoflife.date data on the terminal.
 - [Metaport](https://metaport.sh/) is an easy to use (self-hosted, open-source) SaaS platform for EOL scanning targeted to web development agencies.
+- [endoflife.ai](https://endoflife.ai/) - An reference site + in-browser scanner for EOL checks.
 
 ### Libraries
 
