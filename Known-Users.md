@@ -30,6 +30,7 @@ If your product or team relies on endoflife.date (especially the API), [please l
 - [Metaport](https://metaport.sh/) is an easy to use (self-hosted, open-source) SaaS platform for EOL scanning targeted to web development agencies.
 - [endoflife.ai](https://endoflife.ai/) - An reference site + in-browser scanner for EOL checks.
 - [Activist Checklist](https://activistchecklist.org/updates/) hosts an update checker to tell users whether their devices are updated or not.
+- [getendoflife.com](https://getendoflife.com/) - Uses the dataset to provide release and EOL Tracking notifications.
 
 ### Libraries
 
